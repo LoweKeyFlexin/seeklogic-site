@@ -7,17 +7,18 @@
 <h2>Summary</h2>
 <p>SeekLogic does not collect your personal information. There is no SeekLogic account, no advertising, no analytics, and no tracking. The app contains no third-party SDKs and runs no servers of its own. The only online services it uses are Apple’s: iCloud, to sync your points and themes, and the App Store, if you choose to buy the optional tip.</p>
 <h2>Playing SeekLogic</h2>
-<p>You do not need an account, and you can play Sudoku and Word Search offline. Your unfinished puzzles, pencil marks, timers, settings, and the theme you have selected are stored only on your device. The Sudoku coach runs entirely on your device and never sends your board anywhere. If you delete the app, this information is deleted with it.</p>
+<p>You do not need an account, and you can play Sudoku and Word Search offline. Your settings and the theme you have selected are stored only on your device. Your puzzles in progress are stored on your device and, if you use iCloud, also in your private iCloud database as described below. The Sudoku coach runs entirely on your device and never sends your board anywhere. If you delete the app, this information is deleted with it.</p>
 <h2>iCloud progress sync</h2>
-<p>When you are signed in to iCloud, SeekLogic uses Apple’s CloudKit to keep your progress the same on every device that uses your Apple Account. It stores one record in your private iCloud database. That record contains only:</p>
+<p>When you are signed in to iCloud, SeekLogic uses Apple’s CloudKit to keep your progress the same on every device that uses your Apple Account. It stores two records in your private iCloud database. The progress record contains only:</p>
 <ul>
 <li>your points</li>
 <li>the themes you own</li>
 <li>the days you earned a daily bonus</li>
 <li>for each puzzle you have earned points on, a random puzzle ID, which of its moves have already been rewarded, and whether you finished it</li>
 </ul>
-<p>It does not contain your puzzle grids, pencil marks, timers, settings, selected theme, name, or email address. The record is stored in your own iCloud account under Apple’s iCloud terms. The developer cannot read it, and it is used for nothing except syncing your progress.</p>
-<p>The record is kept until you delete it. To delete it, open <strong>Settings → iCloud Progress → Delete iCloud Progress</strong> and confirm. This erases your synced points, owned themes, and daily streak on every device that uses your Apple Account. Each device applies the deletion the next time it syncs. What remains in iCloud is an empty record that marks the deletion, so an out-of-date device can’t restore the old progress. Your puzzles in progress stay on each device. You can still play if you are not signed in to iCloud. In that case, your progress is saved only on that device.</p>
+<p>The puzzle record contains, for each puzzle you have in progress (at most one Word Search and one Sudoku per difficulty), the puzzle itself, your entries and pencil marks, mistakes, elapsed time, a random puzzle ID, and when you last played it. It lets you resume a puzzle on another device. Points are never stored in the puzzle record.</p>
+<p>Neither record contains your settings, selected theme, name, or email address. Both are stored in your own iCloud account under Apple’s iCloud terms. The developer cannot read them, and they are used for nothing except syncing your progress.</p>
+<p>The records are kept until you delete them. To delete them, open <strong>Settings → iCloud Data → Delete iCloud Progress</strong> and confirm. This erases your synced points, owned themes, daily streak, and synced puzzles on every device that uses your Apple Account. Each device applies the deletion the next time it syncs. What remains in iCloud are empty records that mark the deletion, so an out-of-date device can’t restore the old progress. Puzzles already on each device stay there. You can still play if you are not signed in to iCloud. In that case, your progress is saved only on that device.</p>
 <h2>Optional tip</h2>
 <p>SeekLogic is free. You can choose to buy an optional “coffee” tip, which does not unlock anything. Apple processes the payment through the App Store, and SeekLogic never sees your payment details. To show a thank-you and avoid counting a purchase twice, the app keeps the App Store transaction ID on your device. The tip is not synced to iCloud.</p>
 <h2>Third parties</h2>
