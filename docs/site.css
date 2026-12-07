@@ -1,0 +1,7 @@
+:root { color-scheme: light dark; font:16px/1.65 system-ui, sans-serif; }
+body { margin:0; }
+main { max-width:42rem; margin:auto; padding:clamp(1.25rem,4vw,3rem); }
+h1,h2 { line-height:1.2; }
+h1 { margin:.15em 0 1em; }
+a { color:inherit; }
+nav { display:flex; gap:1em; flex-wrap:wrap; }
